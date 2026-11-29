@@ -124,13 +124,16 @@ const productData = {
 
     "product-1":{
 
-        title:"Solar Panel 550Wp",
+        title:"Box Panel Ionee",
 
-        image:"images/produk.jpg",
+        image:"images/Box Ionee.png",
 
-        desc:"Solar Panel 550Wp memiliki efisiensi tinggi, cocok untuk rumah, industri dan gedung perkantoran."
+        desc :"Box Panel Listrik Ionee Ukuran",
+        desc : "20 x 30 x 12 cm = Rp130.000",
+        desc :"Ukuran 25 x 25 x 12 cm = Rp127.000"
 
     },
+    
 
     "product-2":{
 
@@ -150,7 +153,29 @@ const productData = {
 
         desc:"Battery Lithium digunakan sebagai penyimpanan energi agar listrik tetap tersedia saat malam hari."
 
+    },
+
+    "product-4":{
+
+        title:"Battery 4",
+
+        image:"images/produk.jpg",
+
+        desc:"Battery Lithium digunakan sebagai penyimpanan energi agar listrik tetap tersedia saat malam hari."
+
+    },
+
+    "product-5":{
+
+        title:"Battery 5",
+
+        image:"images/produk.jpg",
+
+        desc:"Battery Lithium digunakan sebagai penyimpanan energi agar listrik tetap tersedia saat malam hari."
+
     }
+    
+
 
 };
 

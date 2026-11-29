@@ -335,7 +335,7 @@ a{
 
 .close:hover{
 
-    background:#F50;
+    background:rgb(0, 98, 255);
 
     color:#fff;
 
@@ -484,9 +484,9 @@ button{
 
 :root{
 
-    --primary:#FE6601;
+    --primary:#3650b9;
     --secondary:#1b1b1b;
-    --yellow:#F7B500;
+    --yellow:#a72b2b;
     --light:#f7f7f7;
     --dark:#222;
     --white:#fff;
@@ -688,11 +688,11 @@ nav .container{
         #ffffff 0%,
         #ffffff 30%,
 
-        #ff8a00 42%,
-        #ff6a00 47%,
-        #ff5500 50%,
-        #ff6a00 53%,
-        #ff8a00 58%,
+        #0091ff 42%,
+        #0066ff 47%,
+        #0040ff 50%,
+        #1500ff 53%,
+        #0066ff 58%,
 
         #ffffff 70%,
         #ffffff 100%
@@ -2064,7 +2064,7 @@ grid-template-columns:repeat(2,1fr);
 
 .hero h1{
 
-font-size:48px;
+font-size:38px;
 
 }
 
@@ -2088,11 +2088,11 @@ position:fixed;
 top:80px;
 left:-100%;
 width:100%;
-background:var(--secondary);
+background:rgb(155, 199, 242);
 flex-direction:column;
 padding:40px;
 transition:.4s;
-box-shadow:0 10px 30px rgba(0,0,0,.1);
+box-shadow:0 10px 30px rgba(11, 149, 235, 0.015);
 
 }
 
@@ -2106,7 +2106,7 @@ left:0;
 .hamburger{
 
 display:block;
-color: var(--light);
+color: blue;
 
 }
 
@@ -2185,7 +2185,7 @@ font-size:24px;
 
 .hero h1{
 
-font-size:30px;
+font-size:25px;
 
 }
 
