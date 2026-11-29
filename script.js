@@ -128,8 +128,8 @@ const productData = {
 
         image:"images/Box Ionee.png",
 
-        desc :"Box Panel Listrik Ionee Ukuran",
-        desc : "20 x 30 x 12 cm = Rp130.000",
+        desc :"Box Panel Listrik Ionee",
+        desc :"Ukuran 20 x 30 x 12 cm = Rp130.000",
         desc :"Ukuran 25 x 25 x 12 cm = Rp127.000"
 
     },
